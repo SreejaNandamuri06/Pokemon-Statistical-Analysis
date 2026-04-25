@@ -1,0 +1,204 @@
+Pokemon Statistical Analysis Report
+==================================================
+
+Total Pokemon: 800
+Total Rows: 800
+Total Columns: 22
+Column Names: ['#', 'Name', 'Type 1', 'Type 2', 'Total', 'HP', 'Attack', 'Defense', 'Sp. Atk', 'Sp. Def', 'Speed', 'Generation', 'Legendary', 'TotalPower', 'Attack_Defense_Ratio', 'PowerCategory', 'LegendaryFlag', 'HighAttackFlag', 'HighSpeedFlag', 'Legendary_AND_HighAttack', 'Legendary_OR_HighSpeed', 'Legendary_XOR_HighSpeed']
+
+First 10 Rows:
+   #                       Name Type 1  Type 2  Total  HP  Attack  Defense  Sp. Atk  Sp. Def  Speed  Generation  Legendary  TotalPower  Attack_Defense_Ratio    PowerCategory  LegendaryFlag  HighAttackFlag  HighSpeedFlag  Legendary_AND_HighAttack  Legendary_OR_HighSpeed  Legendary_XOR_HighSpeed
+0  1                  Bulbasaur  Grass  Poison    318  45      49       49       65       65     45           1      False         318              1.000000          Average              0               0              0                         0                       0                        0
+1  2                    Ivysaur  Grass  Poison    405  60      62       63       80       80     60           1      False         405              0.984127          Average              0               0              0                         0                       0                        0
+2  3                   Venusaur  Grass  Poison    525  80      82       83      100      100     80           1      False         525              0.987952           Strong              0               0              0                         0                       0                        0
+3  3      VenusaurMega Venusaur  Grass  Poison    625  80     100      123      122      120     80           1      False         625              0.813008  Legendary-level              0               0              0                         0                       0                        0
+4  4                 Charmander   Fire    None    309  39      52       43       60       50     65           1      False         309              1.209302          Average              0               0              0                         0                       0                        0
+5  5                 Charmeleon   Fire    None    405  58      64       58       80       65     80           1      False         405              1.103448          Average              0               0              0                         0                       0                        0
+6  6                  Charizard   Fire  Flying    534  78      84       78      109       85    100           1      False         534              1.076923           Strong              0               0              0                         0                       0                        0
+7  6  CharizardMega Charizard X   Fire  Dragon    634  78     130      111      130       85    100           1      False         634              1.171171  Legendary-level              0               1              0                         0                       0                        0
+8  6  CharizardMega Charizard Y   Fire  Flying    634  78     104       78      159      115    100           1      False         634              1.333333  Legendary-level              0               1              0                         0                       0                        0
+9  7                   Squirtle  Water    None    314  44      48       65       50       64     43           1      False         314              0.738462          Average              0               0              0                         0                       0                        0
+
+Last 5 Rows:
+       #                 Name   Type 1 Type 2  Total  HP  Attack  Defense  Sp. Atk  Sp. Def  Speed  Generation  Legendary  TotalPower  Attack_Defense_Ratio    PowerCategory  LegendaryFlag  HighAttackFlag  HighSpeedFlag  Legendary_AND_HighAttack  Legendary_OR_HighSpeed  Legendary_XOR_HighSpeed
+795  719              Diancie     Rock  Fairy    600  50     100      150      100      150     50           6       True         600              0.666667  Legendary-level              1               0              0                         0                       1                        1
+796  719  DiancieMega Diancie     Rock  Fairy    700  50     160      110      160      110    110           6       True         700              1.454545  Legendary-level              1               1              1                         1                       1                        0
+797  720  HoopaHoopa Confined  Psychic  Ghost    600  80     110       60      150      130     70           6       True         600              1.833333  Legendary-level              1               1              0                         1                       1                        1
+798  720   HoopaHoopa Unbound  Psychic   Dark    680  80     160       60      170      130     80           6       True         680              2.666667  Legendary-level              1               1              0                         1                       1                        1
+799  721            Volcanion     Fire  Water    600  80     110      120      130       90     70           6       True         600              0.916667  Legendary-level              1               1              0                         1                       1                        1
+
+Pokemon with Attack > 100 OR Speed > 90:
+Charizard - Attack: 84 Speed: 100
+CharizardMega Charizard X - Attack: 130 Speed: 100
+CharizardMega Charizard Y - Attack: 104 Speed: 100
+BlastoiseMega Blastoise - Attack: 103 Speed: 78
+BeedrillMega Beedrill - Attack: 150 Speed: 145
+Pidgeot - Attack: 80 Speed: 101
+PidgeotMega Pidgeot - Attack: 80 Speed: 121
+Raticate - Attack: 81 Speed: 97
+Fearow - Attack: 90 Speed: 100
+Raichu - Attack: 90 Speed: 110
+Nidoking - Attack: 102 Speed: 85
+Ninetales - Attack: 76 Speed: 100
+Diglett - Attack: 55 Speed: 95
+Dugtrio - Attack: 80 Speed: 120
+Persian - Attack: 70 Speed: 115
+Primeape - Attack: 105 Speed: 95
+Arcanine - Attack: 110 Speed: 95
+Kadabra - Attack: 35 Speed: 105
+Alakazam - Attack: 50 Speed: 120
+AlakazamMega Alakazam - Attack: 50 Speed: 150
+Machamp - Attack: 130 Speed: 55
+Victreebel - Attack: 105 Speed: 70
+Tentacruel - Attack: 70 Speed: 100
+Golem - Attack: 120 Speed: 45
+Rapidash - Attack: 100 Speed: 105
+Dodrio - Attack: 110 Speed: 100
+Muk - Attack: 105 Speed: 50
+Haunter - Attack: 50 Speed: 95
+Gengar - Attack: 65 Speed: 110
+GengarMega Gengar - Attack: 65 Speed: 130
+Krabby - Attack: 105 Speed: 50
+Kingler - Attack: 130 Speed: 75
+Voltorb - Attack: 30 Speed: 100
+Electrode - Attack: 50 Speed: 140
+Hitmonlee - Attack: 120 Speed: 87
+Hitmonchan - Attack: 105 Speed: 76
+Rhydon - Attack: 130 Speed: 40
+KangaskhanMega Kangaskhan - Attack: 125 Speed: 100
+Starmie - Attack: 75 Speed: 115
+Scyther - Attack: 110 Speed: 105
+Jynx - Attack: 50 Speed: 95
+Electabuzz - Attack: 83 Speed: 105
+Magmar - Attack: 95 Speed: 93
+Pinsir - Attack: 125 Speed: 85
+PinsirMega Pinsir - Attack: 155 Speed: 105
+Tauros - Attack: 100 Speed: 110
+Gyarados - Attack: 125 Speed: 81
+GyaradosMega Gyarados - Attack: 155 Speed: 81
+Jolteon - Attack: 65 Speed: 130
+Flareon - Attack: 130 Speed: 65
+
+Total count: 286
+
+Missing Value Handling:
+Missing Type 2 before handling: 386
+Missing Type 2 after handling: 0
+Missing Type 2 values replaced with 'None'
+
+New Columns Created:
+1. TotalPower = HP + Attack + Defense + Sp. Atk + Sp. Def + Speed
+2. Attack_Defense_Ratio = Attack / Defense
+3. PowerCategory = Weak / Average / Strong / Legendary-level
+
+Unique Type 1 and Type 2 combinations: 154
+Sample combinations:
+('Steel', 'Dragon')
+('Steel', 'Ground')
+('Normal', 'Fighting')
+('Fire', 'None')
+('Grass', 'Dragon')
+
+Legendary Flag Analysis:
+Legendary AND High Attack count: 38
+Legendary OR High Speed count: 145
+Legendary XOR High Speed count: 119
+
+Battle Simulation Results:
+Dragonite vs Solrock -> Winner: Dragonite (Attack vs Defense)
+Burmy vs Suicune -> Winner: Suicune (Speed vs TotalPower)
+CameruptMega Camerupt vs Garbodor -> Winner: CameruptMega Camerupt (Attack vs Defense)
+MeowsticFemale vs Vivillon -> Winner: Vivillon (Speed vs TotalPower)
+MeloettaAria Forme vs Mantine -> Winner: MeloettaAria Forme (Attack vs Defense)
+Shedinja vs Wynaut -> Winner: Wynaut (Speed vs TotalPower)
+Ledian vs Cleffa -> Winner: Ledian (Attack vs Defense)
+Nidorina vs Litleo -> Winner: Litleo (Speed vs TotalPower)
+Dunsparce vs MeloettaPirouette Forme -> Winner: MeloettaPirouette Forme (Attack vs Defense)
+Volcanion vs WormadamPlant Cloak -> Winner: WormadamPlant Cloak (Speed vs TotalPower)
+
+Manual Statistics:
+HP Statistics:
+Mean: 69.25875
+Median: 65.0
+Mode: [60]
+Min: 1
+Max: 255
+
+Attack Statistics:
+Mean: 79.00125
+Median: 75.0
+Mode: [100]
+Min: 5
+Max: 190
+
+Defense Statistics:
+Mean: 73.8425
+Median: 70.0
+Mode: [70]
+Min: 5
+Max: 230
+
+Speed Statistics:
+Mean: 68.2775
+Median: 65.0
+Mode: [50]
+Min: 5
+Max: 180
+
+TotalPower Statistics:
+Mean: 435.1025
+Median: 450.0
+Mode: [600]
+Min: 180
+Max: 780
+
+
+Pandas Statistics:
+               HP      Attack     Defense       Speed  TotalPower
+count  800.000000  800.000000  800.000000  800.000000   800.00000
+mean    69.258750   79.001250   73.842500   68.277500   435.10250
+std     25.534669   32.457366   31.183501   29.060474   119.96304
+min      1.000000    5.000000    5.000000    5.000000   180.00000
+25%     50.000000   55.000000   50.000000   45.000000   330.00000
+50%     65.000000   75.000000   70.000000   65.000000   450.00000
+75%     80.000000  100.000000   90.000000   90.000000   515.00000
+max    255.000000  190.000000  230.000000  180.000000   780.00000
+
+Top 5 Strongest Pokemon:
+RayquazaMega Rayquaza
+MewtwoMega Mewtwo Y
+MewtwoMega Mewtwo X
+KyogrePrimal Kyogre
+GroudonPrimal Groudon
+
+Grouped Statistics by Type 1:
+Grass: {'Average HP': np.float64(67.27142857142857), 'Average Attack': np.float64(73.21428571428571), 'Average Defense': np.float64(70.8), 'Average Speed': np.float64(61.92857142857143), 'Average TotalPower': np.float64(421.14285714285717)}
+Fire: {'Average HP': np.float64(69.90384615384616), 'Average Attack': np.float64(84.76923076923077), 'Average Defense': np.float64(67.76923076923077), 'Average Speed': np.float64(74.4423076923077), 'Average TotalPower': np.float64(458.0769230769231)}
+Water: {'Average HP': np.float64(72.0625), 'Average Attack': np.float64(74.15178571428571), 'Average Defense': np.float64(72.94642857142857), 'Average Speed': np.float64(65.96428571428571), 'Average TotalPower': np.float64(430.45535714285717)}
+Bug: {'Average HP': np.float64(56.88405797101449), 'Average Attack': np.float64(70.97101449275362), 'Average Defense': np.float64(70.72463768115942), 'Average Speed': np.float64(61.68115942028985), 'Average TotalPower': np.float64(378.92753623188406)}
+Normal: {'Average HP': np.float64(77.27551020408163), 'Average Attack': np.float64(73.46938775510205), 'Average Defense': np.float64(59.8469387755102), 'Average Speed': np.float64(71.55102040816327), 'Average TotalPower': np.float64(401.68367346938777)}
+Poison: {'Average HP': np.float64(67.25), 'Average Attack': np.float64(74.67857142857143), 'Average Defense': np.float64(68.82142857142857), 'Average Speed': np.float64(63.57142857142857), 'Average TotalPower': np.float64(399.14285714285717)}
+Electric: {'Average HP': np.float64(59.79545454545455), 'Average Attack': np.float64(69.0909090909091), 'Average Defense': np.float64(66.29545454545455), 'Average Speed': np.float64(84.5), 'Average TotalPower': np.float64(443.40909090909093)}
+Ground: {'Average HP': np.float64(73.78125), 'Average Attack': np.float64(95.75), 'Average Defense': np.float64(84.84375), 'Average Speed': np.float64(63.90625), 'Average TotalPower': np.float64(437.5)}
+Fairy: {'Average HP': np.float64(74.11764705882354), 'Average Attack': np.float64(61.529411764705884), 'Average Defense': np.float64(65.70588235294117), 'Average Speed': np.float64(48.588235294117645), 'Average TotalPower': np.float64(413.1764705882353)}
+Fighting: {'Average HP': np.float64(69.85185185185185), 'Average Attack': np.float64(96.77777777777777), 'Average Defense': np.float64(65.92592592592592), 'Average Speed': np.float64(66.07407407407408), 'Average TotalPower': np.float64(416.44444444444446)}
+Psychic: {'Average HP': np.float64(70.63157894736842), 'Average Attack': np.float64(71.45614035087719), 'Average Defense': np.float64(67.6842105263158), 'Average Speed': np.float64(81.49122807017544), 'Average TotalPower': np.float64(475.94736842105266)}
+Rock: {'Average HP': np.float64(65.36363636363636), 'Average Attack': np.float64(92.86363636363636), 'Average Defense': np.float64(100.79545454545455), 'Average Speed': np.float64(55.90909090909091), 'Average TotalPower': np.float64(453.75)}
+Ghost: {'Average HP': np.float64(64.4375), 'Average Attack': np.float64(73.78125), 'Average Defense': np.float64(81.1875), 'Average Speed': np.float64(64.34375), 'Average TotalPower': np.float64(439.5625)}
+Ice: {'Average HP': np.float64(72.0), 'Average Attack': np.float64(72.75), 'Average Defense': np.float64(71.41666666666667), 'Average Speed': np.float64(63.458333333333336), 'Average TotalPower': np.float64(433.4583333333333)}
+Dragon: {'Average HP': np.float64(83.3125), 'Average Attack': np.float64(112.125), 'Average Defense': np.float64(86.375), 'Average Speed': np.float64(83.03125), 'Average TotalPower': np.float64(550.53125)}
+Dark: {'Average HP': np.float64(66.80645161290323), 'Average Attack': np.float64(88.38709677419355), 'Average Defense': np.float64(70.2258064516129), 'Average Speed': np.float64(76.16129032258064), 'Average TotalPower': np.float64(445.741935483871)}
+Steel: {'Average HP': np.float64(65.22222222222223), 'Average Attack': np.float64(92.70370370370371), 'Average Defense': np.float64(126.37037037037037), 'Average Speed': np.float64(55.25925925925926), 'Average TotalPower': np.float64(487.7037037037037)}
+Flying: {'Average HP': np.float64(70.75), 'Average Attack': np.float64(78.75), 'Average Defense': np.float64(66.25), 'Average Speed': np.float64(102.5), 'Average TotalPower': np.float64(485.0)}
+
+Grouped Statistics by Generation:
+1: {'Average HP': np.float64(65.81927710843374), 'Average Attack': np.float64(76.63855421686748), 'Average Defense': np.float64(70.86144578313252), 'Average Speed': np.float64(72.58433734939759), 'Average TotalPower': np.float64(426.81325301204816)}
+2: {'Average HP': np.float64(71.20754716981132), 'Average Attack': np.float64(72.02830188679245), 'Average Defense': np.float64(73.38679245283019), 'Average Speed': np.float64(61.81132075471698), 'Average TotalPower': np.float64(418.2830188679245)}
+3: {'Average HP': np.float64(66.54375), 'Average Attack': np.float64(81.625), 'Average Defense': np.float64(74.1), 'Average Speed': np.float64(66.925), 'Average TotalPower': np.float64(436.225)}
+4: {'Average HP': np.float64(73.08264462809917), 'Average Attack': np.float64(82.86776859504133), 'Average Defense': np.float64(78.13223140495867), 'Average Speed': np.float64(71.33884297520662), 'Average TotalPower': np.float64(459.0165289256198)}
+5: {'Average HP': np.float64(71.78787878787878), 'Average Attack': np.float64(82.06666666666666), 'Average Defense': np.float64(72.32727272727273), 'Average Speed': np.float64(68.07878787878788), 'Average TotalPower': np.float64(434.9878787878788)}
+6: {'Average HP': np.float64(68.26829268292683), 'Average Attack': np.float64(75.8048780487805), 'Average Defense': np.float64(76.6829268292683), 'Average Speed': np.float64(66.4390243902439), 'Average TotalPower': np.float64(436.3780487804878)}
+
+Grouped Statistics by Legendary:
+False: {'Average HP': np.float64(67.18231292517007), 'Average Attack': np.float64(75.66938775510204), 'Average Defense': np.float64(71.55918367346939), 'Average Speed': np.float64(65.45578231292517), 'Average TotalPower': np.float64(417.21360544217686)}
+True: {'Average HP': np.float64(92.73846153846154), 'Average Attack': np.float64(116.67692307692307), 'Average Defense': np.float64(99.66153846153846), 'Average Speed': np.float64(100.18461538461538), 'Average TotalPower': np.float64(637.3846153846154)}
